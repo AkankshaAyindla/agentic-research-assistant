@@ -1,0 +1,5 @@
+pytest==8.3.4
+matplotlib==3.9.3
+# Optional: only needed for real LLM providers (mock runs offline).
+# openai==1.58.1
+# anthropic==0.42.0
